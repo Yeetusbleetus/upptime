@@ -88,7 +88,7 @@
       "2026-10-23": 1440,
       "2026-10-22": 1440,
       "2026-10-21": 272,
-      "2026-12-20": 752,
+      "2026-12-20": 758,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -132,17 +132,17 @@
     "url": "https://nas.crimson.work/",
     "icon": "https://icons.duckduckgo.com/ip3/nas.crimson.work.ico",
     "slug": "crim-nas",
-    "status": "down",
+    "status": "up",
     "uptime": "99.03%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.54%",
+    "uptimeWeek": "99.93%",
     "uptimeMonth": "93.42%",
     "uptimeYear": "98.76%",
     "time": 931,
-    "timeDay": 10128,
-    "timeWeek": 3077,
-    "timeMonth": 1763,
-    "timeYear": 961,
+    "timeDay": 6898,
+    "timeWeek": 2784,
+    "timeMonth": 1725,
+    "timeYear": 960,
     "dailyMinutesDown": {
       "2025-12-30": 403,
       "2026-01-29": 17,
@@ -159,7 +159,7 @@
       "2026-11-19": 1440,
       "2026-11-18": 270,
       "2026-11-30": 269,
-      "2026-12-20": 0
+      "2026-12-20": 7
     }
   }
 ]
